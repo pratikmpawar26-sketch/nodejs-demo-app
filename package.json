@@ -4,7 +4,7 @@
   "description": "Sample Node.js application for a GitHub Actions CI/CD task",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js",
-    "test": "node --test"
-  }
+   "start": "node app.js",
+   "test": "node --test"
+   }
 }
